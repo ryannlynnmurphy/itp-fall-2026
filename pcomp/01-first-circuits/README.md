@@ -34,6 +34,10 @@ First physical-computing lab: build basic breadboard circuits (LED, resistor, pu
 | Breadboard started smoking | LED circuit powered **without** the voltage regulator. Add the regulator. |
 | Button circuit dead for 3 hours | Voltage regulator output suspected too strong. Replacing/re-checking it fixed the circuit, with help from three people on the Fab Lab floor. |
 
+## Likely related course lab
+
+The course's *Setting Up A Breadboard* lab uses a 9-12V supply through a **5V 7805 voltage regulator**. The 7805 has three legs (input, ground, output) and is easy to wire backwards or to mix up with a transistor, which looks similar; a wrongly wired regulator can overheat or give the wrong voltage. This is a suggestion for what to check, not a confirmed diagnosis of what happened.
+
 ## Open questions (from the original post)
 
 1. Why do transistors and voltage regulators look the same? (Both commonly come in the three-legged TO-220 / TO-92 style packages, so they are easy to confuse. Check the part marking.)

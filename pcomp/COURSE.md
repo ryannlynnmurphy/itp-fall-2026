@@ -36,3 +36,17 @@ Mapping is by topic, not by exact date.
 - `analogWrite()` and `analogRead()`: the course notes say you do not need `pinMode()` for analog input or PWM output. PWM output works on the `~` pins.
 - Serial note from the course: on boards like the Nano and MKR family, `Serial` talks to the computer over USB and `Serial1` talks to other devices on the RX/TX pins, so using those pins does not break uploads.
 - USB HID note: including the Keyboard library changes the board's serial port number, so you may need to re-select the port.
+
+## Official labs behind each project
+
+Lab pages: https://itp.nyu.edu/physcomp/labs/. The labs are meant to be done before class and documented on the blog.
+
+| Project | Relevant official labs |
+|---------|------------------------|
+| [First circuits](./01-first-circuits) | *Lab: Electronics* (multimeter, Ohm's Law, series vs. parallel), *Lab: Setting Up A Breadboard* (9-12V supply through a 5V 7805 voltage regulator), *Lab: Switches and Pushbuttons*, *Lab: Digital Input and Output with an Arduino* |
+| [Analog input LED dimmer](./02-analog-input-led-dimmer) | *Lab: Analog In with an Arduino* |
+| [Arduino fundamentals, OLED, motors](./03-arduino-fundamentals-oled-motors) | *Lab: OLED Screen Display using I2C*; motors: *Lab: Servo Motor Control with an Arduino*, *Lab: Using a Transistor to Control a High Current Load*, *Lab: DC Motor Control Using an H-Bridge* |
+| [Bubble machine (midterm)](./04-bubble-machine-midterm) | *Lab: Servo Motor Control with an Arduino*, *Lab: Sensor Change Detection* (thresholds) |
+| [Serial: Arduino and p5.js](./05-serial-arduino-p5) | *Lab: Intro to Asynchronous Serial Communications*, *Lab: Serial Input to p5.js Using the p5.webserial Library*, *Lab: Serial Output From p5.js Using the p5.webserial Library*, *Lab: Two-Way (Duplex) Serial Communication Using An Arduino and the p5.webserial Library* |
+
+The Nov 10 project's "texietalkies" are the duplex lab: sending data both ways between the Arduino and p5.js. The one-port-at-a-time problem comes from the browser (WebSerial) holding the port, so the Arduino IDE cannot upload while the p5 sketch is connected. Disconnect in p5 first.
