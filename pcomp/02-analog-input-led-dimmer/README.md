@@ -13,7 +13,7 @@ Physical Computing lab: read a potentiometer on an Arduino analog pin and use it
 
 ## Hardware
 
-- Arduino-compatible board (the sketch's compile output reports a 32 KB flash / 2 KB RAM part, i.e. ATmega328-class)
+- Arduino board. The course uses the **Nano 33 IoT**, but the compile output in the post (30720 bytes of flash, 2048 bytes of RAM) describes a classic ATmega328-based board, which suggests the IDE had a different board selected (see the troubleshooting log)
 - Potentiometer on analog pin **A0**
 - LED on PWM pin **9**
 - Breadboard, jumper wires (a current-limiting resistor for the LED is standard for this circuit; the post does not record the value)
@@ -40,6 +40,8 @@ Physical Computing lab: read a potentiometer on an Arduino analog pin and use it
 | 3 | Installed new drivers | No change. |
 
 **Status: unresolved** at the time of writing.
+
+**Likely cause, from the course syllabus:** the class board is the **Nano 33 IoT**, which has a different processor (SAMD21, 256 KB flash, 32 KB RAM) and uploads without avrdude. The post's compile output reports 30720 bytes of flash and 2048 bytes of RAM, which is an ATmega328 board such as a classic Nano or Uno, and `programmer is not responding` / `not in sync` are avrdude (AVR) messages. So the IDE was almost certainly set to the wrong board. In the Arduino IDE, choose *Tools > Board* and select **Arduino Nano 33 IoT** (install the *Arduino SAMD Boards* core if it is not listed), then pick its port. This is an inference from the output, not something confirmed on your machine.
 
 Ideas to try next (not from the original post): swap the USB cable for a known data cable, confirm the board and processor under *Tools*, check Device Manager for the board's COM port appearing and disappearing when plugged in, and try a different USB port.
 
