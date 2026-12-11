@@ -1,6 +1,6 @@
 # pcomp: Physical Computing
 
-Weekly labs and projects, Fall 2026. **[LABS.md](./LABS.md) lists every lab one by one with its date.** See [COURSE.md](./COURSE.md) for the course info and which class each project belongs to. Each folder is one lab with documentation, code (where there is any), images, and the original blog post.
+Weekly labs and projects, Fall 2026. **[LABS.md](./LABS.md) lists every lab one by one with its date**, and [SUBMISSIONS.md](./SUBMISSIONS.md) maps the class tracking sheet's columns to posts. See [COURSE.md](./COURSE.md) for the course info and which class each project belongs to. Each folder is one lab with documentation, code (where there is any), images, and the original blog post.
 
 1. [First circuits](./01-first-circuits)
 2. [Analog input LED dimmer](./02-analog-input-led-dimmer)
