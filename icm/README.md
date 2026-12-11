@@ -1,6 +1,6 @@
 # icm: Introduction to Computational Media
 
-Weekly p5.js assignments, Fall 2026. Each folder is one assignment with documentation, code, images, and the original blog post.
+Weekly p5.js assignments, Fall 2026. See [COURSE.md](./COURSE.md) for the syllabus, weekly topics, and AI-use notes. Each folder is one assignment with documentation, code, images, and the original blog post.
 
 1. [Geometric drawing](./01-p5-geometric-drawing)
 2. [Interactive sketches](./02-interactive-sketches)
