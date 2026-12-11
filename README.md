@@ -20,6 +20,8 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | 2026-09-29 | [Arduino fundamentals, OLED display, and the motor problem](./pcomp/03-arduino-fundamentals-oled-motors) |
 | 2026-10-20 | [Magic bubble machine (midterm, group)](./pcomp/04-bubble-machine-midterm) |
 | 2026-11-10 | [Serial communication: Arduino and p5.js](./pcomp/05-serial-arduino-p5) |
+| (date not recorded) | [NeuroTone proposal: accessible music-making](./pcomp/06-neurotone-proposal) |
+| (date not recorded) | [NeuroTone final (Week 12): video installation](./pcomp/07-neurotone-final-week12) |
 
 ### icm / code
 

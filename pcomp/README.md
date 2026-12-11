@@ -7,3 +7,5 @@ Weekly labs and projects, Fall 2026. **[LABS.md](./LABS.md) lists every lab one 
 3. [Arduino fundamentals, OLED, motors](./03-arduino-fundamentals-oled-motors)
 4. [Magic bubble machine (midterm)](./04-bubble-machine-midterm)
 5. [Serial: Arduino and p5.js](./05-serial-arduino-p5)
+6. [NeuroTone proposal (accessible music-making)](./06-neurotone-proposal)
+7. [NeuroTone final, Week 12 (video installation)](./07-neurotone-final-week12)
