@@ -15,19 +15,19 @@
 
 | Week | Topic | Projects here |
 |------|-------|---------------|
-| 1 | Introduction and drawing | [Geometric drawing](./01-p5-geometric-drawing) |
-| 2 | Animation: variables | [Interactive sketches](./02-interactive-sketches) (self-moving pac-man) |
-| 3 | Interaction: conditionals | [Interactive sketches](./02-interactive-sketches), [Falling-food game](./03-falling-food-game) |
-| 4 | Repetition: loops | [Cone brush with for loops](./04-for-loops-cone-redo) |
-| 5 | Organization: functions | [Minecraft-inspired platformer](./05-minecraft-platformer) |
-| 6 | More repetition: objects and arrays | [Build a tree](./06-arrays-objects-build-a-tree) |
+| 1 | Introduction and drawing | [Geometric drawing](./code/01-p5-geometric-drawing) |
+| 2 | Animation: variables | [Interactive sketches](./code/02-interactive-sketches) (self-moving pac-man) |
+| 3 | Interaction: conditionals | [Interactive sketches](./code/02-interactive-sketches), [Falling-food game](./code/03-falling-food-game) |
+| 4 | Repetition: loops | [Cone brush with for loops](./code/04-for-loops-cone-redo) |
+| 5 | Organization: functions | [Minecraft-inspired platformer](./code/05-minecraft-platformer) |
+| 6 | More repetition: objects and arrays | [Build a tree](./code/06-arrays-objects-build-a-tree) |
 | 7 | The DOM, final project presentations | |
 
 ### ICM: Media (weeks 8 to 14)
 
 | Week | Topic | Projects here |
 |------|-------|---------------|
-| 8 to 9 | Pixels: pixels as data, manipulating pixel data (`createCapture()`, the pixel array, video effects, computational color) | [Spy hole](./07-spy-hole-webcam-clip) |
+| 8 to 9 | Pixels: pixels as data, manipulating pixel data (`createCapture()`, the pixel array, video effects, computational color) | [Spy hole](./media/01-spy-hole-webcam-clip) |
 | 10 to 11 | Sound | |
 | 12 | Text | |
 | 13 | Data | |
@@ -43,10 +43,10 @@ AI and outside-help use in this repo, as stated in the original posts:
 
 | Project | Use |
 |---------|-----|
-| [Geometric drawing](./01-p5-geometric-drawing) | No AI. Hex-to-RGB converter at htmlcolorcodes.com. |
-| [Falling-food game](./03-falling-food-game) | "Asked Google for a bit of help." |
-| [Minecraft-inspired platformer](./05-minecraft-platformer) | Googled the keyboard control functions. |
-| [Spy hole](./07-spy-hole-webcam-clip) | Found `clip()` through Google. |
+| [Geometric drawing](./code/01-p5-geometric-drawing) | No AI. Hex-to-RGB converter at htmlcolorcodes.com. |
+| [Falling-food game](./code/03-falling-food-game) | "Asked Google for a bit of help." |
+| [Minecraft-inspired platformer](./code/05-minecraft-platformer) | Googled the keyboard control functions. |
+| [Spy hole](./media/01-spy-hole-webcam-clip) | Found `clip()` through Google. |
 
 (The one AI mention in the PComp posts, Gemini during the Sep 22 upload debugging, is in [pcomp/02](../pcomp/02-analog-input-led-dimmer).)
 
