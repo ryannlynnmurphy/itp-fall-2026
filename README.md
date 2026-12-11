@@ -37,6 +37,7 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | Date | Project |
 |------|---------|
 | 2026-11-16 | [Spy hole: webcam revealed through a clipped circle](./icm/media/01-spy-hole-webcam-clip) |
+| (date not recorded) | [Hand choir: handPose-controlled sine choir](./icm/media/02-handpose-choir) |
 
 ## Still to add
 

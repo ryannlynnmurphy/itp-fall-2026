@@ -28,7 +28,7 @@
 | Week | Topic | Projects here |
 |------|-------|---------------|
 | 8 to 9 | Pixels: pixels as data, manipulating pixel data (`createCapture()`, the pixel array, video effects, computational color) | [Spy hole](./media/01-spy-hole-webcam-clip) |
-| 10 to 11 | Sound | |
+| 10 to 11 | Sound | [Hand choir](./media/02-handpose-choir) |
 | 12 | Text | |
 | 13 | Data | |
 | 14 | Final project presentations | |
@@ -47,6 +47,7 @@ AI and outside-help use in this repo, as stated in the original posts:
 | [Falling-food game](./code/03-falling-food-game) | "Asked Google for a bit of help." |
 | [Minecraft-inspired platformer](./code/05-minecraft-platformer) | Googled the keyboard control functions. |
 | [Spy hole](./media/01-spy-hole-webcam-clip) | Found `clip()` through Google. |
+| [Hand choir](./media/02-handpose-choir) | Google Gemini helped with `pickChord`; based on the ml5 handPose example. |
 
 (The one AI mention in the PComp posts, Gemini during the Sep 22 upload debugging, is in [pcomp/02](../pcomp/02-analog-input-led-dimmer).)
 
