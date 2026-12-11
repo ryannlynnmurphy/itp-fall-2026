@@ -5,7 +5,7 @@
 | **Course** | Introduction to Computational Media (ICM): Media |
 | **Term** | Fall 2026, NYU ITP |
 | **Unit** | Sound |
-| **Date** | not recorded |
+| **Date** | 2026-12-06 |
 | **Original post** | none saved yet; this folder is documentation of the code you sent |
 
 ## Summary
@@ -78,4 +78,4 @@ Triads taken from a note-frequency chart, as frequencies in Hz.
 
 ## Not recorded
 
-Date, a screenshot or screen recording of it running, and any written reflection. Add them here, or send the Substack post and I will add it verbatim.
+A screenshot or screen recording of it running, and any written reflection. Add them here, or send the Substack post and I will add it verbatim.
