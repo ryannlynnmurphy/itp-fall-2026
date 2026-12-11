@@ -49,7 +49,7 @@ AI and outside-help use in this repo, as stated in the original posts:
 | [Spy hole](./media/01-spy-hole-webcam-clip) | Found `clip()` through Google. |
 | [Hand choir](./media/02-handpose-choir) | Google Gemini helped with `pickChord`; based on the ml5 handPose example. |
 
-(The one AI mention in the PComp posts, Gemini during the Sep 22 upload debugging, is in [pcomp/02](../pcomp/02-analog-input-led-dimmer).)
+(The one AI mention in the PComp posts, Gemini during the Sep 22 upload debugging, is in [pcomp/02](../pcomp/week-03-digital-input-output/02-analog-input-led-dimmer).)
 
 ## Pixels references (relevant to the spy hole)
 

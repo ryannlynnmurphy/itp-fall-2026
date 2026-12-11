@@ -7,7 +7,7 @@
 | **Submission** | Final project proposal (the "Proposal" column) |
 | **Date** | not recorded |
 | **Source** | Google Doc: "Final Project Documentation and Proposal: NeuroTone: a brain-and-body instrument for accessible music-making" |
-| **Next stage** | [NeuroTone final (Week 12)](../07-neurotone-final-week12), which turns this into a video installation |
+| **Next stage** | [NeuroTone final (Week 12)](../../week-12-final-project/07-neurotone-final-week12), which turns this into a video installation |
 
 ## Summary
 

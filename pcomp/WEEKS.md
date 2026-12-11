@@ -5,17 +5,17 @@ Class meets Tuesdays. Week 1 is counted as Sep 8, which matches your posts ("wee
 | Week | Date | Syllabus topic | In this repo |
 |------|------|----------------|--------------|
 | 1 | Sep 8 | What does the user do? Breadboard layouts | Nothing |
-| 2 | Sep 15 | Electricity and basic circuits | [First circuits](./01-first-circuits) |
-| 3 | Sep 22 | Digital input and output | [Analog input LED dimmer](./02-analog-input-led-dimmer) |
-| 4 | Sep 29 | Analog input and PWM | [Arduino fundamentals, OLED, motors](./03-arduino-fundamentals-oled-motors) |
+| 2 | Sep 15 | Electricity and basic circuits | [First circuits](./week-02-electricity-and-basic-circuits/01-first-circuits) |
+| 3 | Sep 22 | Digital input and output | [Analog input LED dimmer](./week-03-digital-input-output/02-analog-input-led-dimmer) |
+| 4 | Sep 29 | Analog input and PWM | [Arduino fundamentals, OLED, motors](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) |
 | 5 | Oct 6 | Soldering, connectors, enclosures | Nothing |
 | 6 | Oct 13 | Motors | Nothing |
-| 7 | Oct 20 | Midterm | [Bubble machine (midterm)](./04-bubble-machine-midterm) |
+| 7 | Oct 20 | Midterm | [Bubble machine (midterm)](./week-07-midterm/04-bubble-machine-midterm) |
 | 8 | Oct 27 | Serial communication | Nothing |
 | 9 | Nov 3 | Serial: UART, `Serial` vs `Serial1` | Nothing |
-| 10 | Nov 10 | Final proposals, I2C, SPI | [Serial: Arduino and p5.js](./05-serial-arduino-p5), [NeuroTone proposal](./06-neurotone-proposal) |
+| 10 | Nov 10 | Final proposals, I2C, SPI | [Serial: Arduino and p5.js](./week-10-proposals-i2c-spi/05-serial-arduino-p5), [NeuroTone proposal](./week-10-proposals-i2c-spi/06-neurotone-proposal) |
 | 11 | Nov 17 | USB HID: keyboard and mouse | Nothing |
-| 12 | Nov 24 | Final project | [NeuroTone final (Week 12)](./07-neurotone-final-week12) |
+| 12 | Nov 24 | Final project | [NeuroTone final (Week 12)](./week-12-final-project/07-neurotone-final-week12) |
 | 13 | Dec 1 | | Nothing |
 | 14 | Dec 8 | | Nothing |
 
@@ -25,19 +25,19 @@ Syllabus: INPUT -> COMPUTATION -> OUTPUT, breadboard layouts, care of the Nano 3
 
 ## Week 2 (Sep 15): electricity and basic circuits
 
-- **Post:** [First circuits](./01-first-circuits) (Substack, 2026-09-15, "itp week two")
+- **Post:** [First circuits](./week-02-electricity-and-basic-circuits/01-first-circuits) (Substack, 2026-09-15, "itp week two")
 - **Labs:** Electronics (done), Setting Up A Breadboard (done, inferred), Switches and Pushbuttons (done), Components (question only), Digital Input and Output (partly done)
 - **Outcome:** LED and resistor circuits worked; the button circuit took about 3 hours and was fixed by the voltage regulator. Two LEDs, three buttons, potentiometer and motor were not finished.
 
 ## Week 3 (Sep 22): digital input and output
 
-- **Post:** [Analog input LED dimmer](./02-analog-input-led-dimmer) (Substack, 2026-09-22, "physical computing week three")
+- **Post:** [Analog input LED dimmer](./week-03-digital-input-output/02-analog-input-led-dimmer) (Substack, 2026-09-22, "physical computing week three")
 - **Labs:** Analog In with an Arduino (upload failed at the time)
 - **Note:** the syllabus covers digital I/O this week, but the post is the potentiometer and LED lab, which is the analog topic in week 4. The likely cause of the failed upload was the wrong board selected in the IDE (see the project README).
 
 ## Week 4 (Sep 29): analog input and PWM
 
-- **Post:** [Arduino fundamentals, OLED, motors](./03-arduino-fundamentals-oled-motors) (Substack, 2026-09-29)
+- **Post:** [Arduino fundamentals, OLED, motors](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) (Substack, 2026-09-29)
 - **Labs:** OLED Screen Display using I2C (done), motors (not working; the lab is not named)
 - **Outcome:** previous labs working; OLED fixed by installing libraries; motors failed without the correct motor board.
 
@@ -51,7 +51,7 @@ No post.
 
 ## Week 7 (Oct 20): midterm
 
-- **Post:** [Bubble machine (midterm)](./04-bubble-machine-midterm) (Substack, 2026-10-20, group project with Hailey and Grace)
+- **Post:** [Bubble machine (midterm)](./week-07-midterm/04-bubble-machine-midterm) (Substack, 2026-10-20, group project with Hailey and Grace)
 - **Labs used:** Servo Motor Control, Sensor Change Detection (inferred)
 - **Outcome:** microphone-triggered servo bubble machine plus a separate remote wand. Projector idea postponed.
 
@@ -65,9 +65,9 @@ No post.
 
 ## Week 10 (Nov 10): final proposals, I2C, SPI
 
-- **Post:** [Serial: Arduino and p5.js](./05-serial-arduino-p5) (Substack, 2026-11-10). Make-up work for the serial labs after being sick, so it covers weeks 8 to 9 material.
+- **Post:** [Serial: Arduino and p5.js](./week-10-proposals-i2c-spi/05-serial-arduino-p5) (Substack, 2026-11-10). Make-up work for the serial labs after being sick, so it covers weeks 8 to 9 material.
 - **Labs:** Intro to Asynchronous Serial, p5.webserial input and duplex (inferred), `map()`
-- **Proposal:** [NeuroTone proposal](./06-neurotone-proposal). The Google Doc is undated; I placed it here because final proposals are this week in the syllabus.
+- **Proposal:** [NeuroTone proposal](./week-10-proposals-i2c-spi/06-neurotone-proposal). The Google Doc is undated; I placed it here because final proposals are this week in the syllabus.
 
 ## Week 11 (Nov 17): USB HID
 
@@ -75,7 +75,7 @@ No post.
 
 ## Week 12 (Nov 24): final project
 
-- **Document:** [NeuroTone final (Week 12)](./07-neurotone-final-week12) (Google Doc, undated). It mentions a Dec 7 file, so it was written after the date I calculated for this week.
+- **Document:** [NeuroTone final (Week 12)](./week-12-final-project/07-neurotone-final-week12) (Google Doc, undated). It mentions a Dec 7 file, so it was written after the date I calculated for this week.
 
 ## Weeks 13 and 14
 

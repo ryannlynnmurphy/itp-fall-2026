@@ -7,7 +7,7 @@
 | **Submission** | Final project documentation (the "Week 12" column) |
 | **Date** | not recorded (the document mentions a Dec 7 backup file, so it was written after that) |
 | **Source** | Google Doc: "NeuroTone final project documentation" |
-| **Earlier stage** | [NeuroTone proposal](../06-neurotone-proposal), an accessible instrument |
+| **Earlier stage** | [NeuroTone proposal](../../week-10-proposals-i2c-spi/06-neurotone-proposal), an accessible instrument |
 | **Code in this folder** | [`eeg_music_controller.ino`](./eeg_music_controller.ino), the Arduino sketch |
 
 ## Summary
