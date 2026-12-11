@@ -5,3 +5,5 @@ Weekly labs and projects, Fall 2026. Each folder is one lab with documentation, 
 1. [First circuits](./01-first-circuits)
 2. [Analog input LED dimmer](./02-analog-input-led-dimmer)
 3. [Arduino fundamentals, OLED, motors](./03-arduino-fundamentals-oled-motors)
+4. [Magic bubble machine (midterm)](./04-bubble-machine-midterm)
+5. [Serial: Arduino and p5.js](./05-serial-arduino-p5)

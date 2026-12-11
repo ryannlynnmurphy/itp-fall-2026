@@ -18,6 +18,8 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | 2026-09-15 | [First circuits: breadboard, voltage regulator, button](./pcomp/01-first-circuits) |
 | 2026-09-22 | [Analog input: potentiometer-controlled LED](./pcomp/02-analog-input-led-dimmer) |
 | 2026-09-29 | [Arduino fundamentals, OLED display, and the motor problem](./pcomp/03-arduino-fundamentals-oled-motors) |
+| 2026-10-20 | [Magic bubble machine (midterm, group)](./pcomp/04-bubble-machine-midterm) |
+| 2026-11-10 | [Serial communication: Arduino and p5.js](./pcomp/05-serial-arduino-p5) |
 
 ### icm
 
@@ -26,8 +28,11 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | 2026-09-21 | [Geometric drawing with p5.js primitives](./icm/01-p5-geometric-drawing) |
 | 2026-09-28 | [Interactive sketches](./icm/02-interactive-sketches) |
 | 2026-10-05 | [Falling-food catch game](./icm/03-falling-food-game) |
-| 2026-11-16 | [Spy hole: webcam revealed through a clipped circle](./icm/04-spy-hole-webcam-clip) |
+| 2026-10-14 | [Cone brush redone with for loops](./icm/04-for-loops-cone-redo) |
+| 2026-10-19 | [Minecraft-inspired platformer (beginnings)](./icm/05-minecraft-platformer) |
+| 2026-11-02 | [Build a tree: objects, arrays, loops](./icm/06-arrays-objects-build-a-tree) |
+| 2026-11-16 | [Spy hole: webcam revealed through a clipped circle](./icm/07-spy-hole-webcam-clip) |
 
 ## Still to add
 
-The Substack also has later posts (Oct 14, Oct 19, Oct 20, Nov 2, Nov 10, and the Sep 24 and Sep 28 non-lab posts) that were not in the saved export and are not documented here yet.
+The Sep 24 non-lab post ("emdr is one of the best things to ever happen to me") is not included; it isn't coursework. Send it if you want it added.
