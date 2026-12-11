@@ -26,7 +26,8 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | 2026-09-21 | [Geometric drawing with p5.js primitives](./icm/01-p5-geometric-drawing) |
 | 2026-09-28 | [Interactive sketches](./icm/02-interactive-sketches) |
 | 2026-10-05 | [Falling-food catch game](./icm/03-falling-food-game) |
+| 2026-11-16 | [Spy hole: webcam revealed through a clipped circle](./icm/04-spy-hole-webcam-clip) |
 
 ## Still to add
 
-The Substack also has later posts (Oct 14, Oct 19, Oct 20, Nov 2, Nov 10, Nov 16, and the Sep 24 and Sep 28 non-lab posts) that were not in the saved export and are not documented here yet.
+The Substack also has later posts (Oct 14, Oct 19, Oct 20, Nov 2, Nov 10, and the Sep 24 and Sep 28 non-lab posts) that were not in the saved export and are not documented here yet.
