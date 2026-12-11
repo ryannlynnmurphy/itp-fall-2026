@@ -1,0 +1,7 @@
+# pcomp: Physical Computing
+
+Weekly labs and projects, Fall 2026. Each folder is one lab with documentation, code (where there is any), images, and the original blog post.
+
+1. [First circuits](./01-first-circuits)
+2. [Analog input LED dimmer](./02-analog-input-led-dimmer)
+3. [Arduino fundamentals, OLED, motors](./03-arduino-fundamentals-oled-motors)
