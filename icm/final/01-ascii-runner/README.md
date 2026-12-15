@@ -50,3 +50,7 @@ run A  run B  jump
 
 - **Platforms may scroll twice as fast as intended.** `landOnPlatform()` also does `p.x -= scrollSpeed` inside its loop, on top of `scrollWorld()`. So the world moves at `2 * scrollSpeed` (6 px per frame, not 3), and `distance` only counts half of it. This may be a leftover from an earlier version. I haven't changed it, because it also sets how hard the jumps feel.
 - `scrollSpeed` is set to 3 and never increases, so difficulty does not ramp up. `distance` is tracked but never drawn, so there is no score on screen yet.
+
+## AI use
+
+I used Claude to help with the physics and player mechanics (gravity, landing, collision). It is noted in a comment at the bottom of `sketch.js`.
