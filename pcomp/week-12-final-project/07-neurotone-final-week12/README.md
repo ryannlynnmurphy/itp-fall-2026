@@ -1,39 +1,6 @@
-# NeuroTone: final project (Week 12), video installation you play with your body
-
-| | |
-|---|---|
-| **Course** | Physical Computing (PComp) |
-| **Term** | Fall 2026, NYU ITP |
-| **Submission** | Final project documentation (the "Week 12" column) |
-| **Date** | not recorded (the document mentions a Dec 7 backup file, so it was written after that) |
-| **Source** | Google Doc: "NeuroTone final project documentation" |
-| **Earlier stage** | [NeuroTone proposal](../../week-10-proposals-i2c-spi/06-neurotone-proposal), an accessible instrument |
-| **Code in this folder** | [`eeg_music_controller.ino`](./eeg_music_controller.ino), the Arduino sketch |
-
-## Summary
-
-The proposal's instrument became a **video installation**. A Muse 2 headband, a hand-built Arduino controller and a MIDI keyboard drive a synth and a screen of found video, so that the picture and the sound are the same material. On screen, particles born on the edges of people in the footage carry a hidden, fixed total of "resource": a few hold most of it and look large, bone-white and sharp, and playing gives light to some particles and takes it from others. The piece asks whose story gets told and how.
-
-The document covers: what it is, the question underneath it, the Arduino controller (wiring, full sketch, how it works), parts and signal flow, controls, the visuals, the brain signal and its limits, running and fixing it, known limits, a file map, and credits with AI disclosure.
-
-## Physical computing in this project
-
-The part built from bare components is the **Arduino Nano 33 IoT controller**: two potentiometers (A0, A1), one button (A6 to GND with the internal pull-up), and the built-in LSM6DS3 gyroscope, sending `pot1,pot2,button1,gx,gy,gz` over USB serial at 115200 baud, 20 lines per second. The sketch only reports raw readings; all musical decisions are made later in Python. The sketch is saved in this folder exactly as printed in the document.
-
-## Media
-
-The saved copy has no images. The document describes two photos (the full setup on a workbench, and a player with the Muse headband under headphones) and lists what is still to add: a closer photo of the Arduino board and wiring, a screen recording of the piece running, credits, and an artist's statement.
-
-## Notes on the document
-
-- The sketch's header comment still calls the button "Play/Pause", but in the final piece the button starts and stops the hi-hats. The document says so and leaves the code unchanged.
-- It states that testing with disabled musicians, a mount for the hand-held board, screen-reader and switch access, and a photosensitivity check carried over from the proposal and still need confirming before handing in.
-
----
-
-## Original document (verbatim)
-
 # NeuroTone: final project documentation
+
+Code: [`eeg_music_controller.ino`](./eeg_music_controller.ino)
 
 ## What it is?
 

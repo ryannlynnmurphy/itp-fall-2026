@@ -1,49 +1,6 @@
 # Interactive sketches: ryann paint, shaking text, cone brush, growing pac-man
 
-| | |
-|---|---|
-| **Course** | Introduction to Computational Media (ICM) |
-| **Term** | Fall 2026, NYU ITP |
-| **Date** | 2026-09-28 |
-| **Original post** | [making interactive things is fun](https://ryannlynn.substack.com/p/making-interactive-things-is-fun) |
-
-## Summary
-
-Four p5.js sketches exploring interaction, text primitives, and motion. The sketches live in the p5.js web editor; their source was not pasted into the post, so this folder links to them.
-
-## Sketches
-
-| Sketch | What it does | Link |
-|--------|--------------|------|
-| **ryann paint** | One-line brush. Each press sets a new random background color and a new random brush color. Explores text primitives. Rainbow used as a variable. | https://github.com/lmccart/gswp5.js-code/blob/master/08_Motion/Ex_08_04.js (listed in the post as the linked source for this item; also cited as the reference used for conditionals) |
-| **Expressive text** | Words and paragraphs that shake, using `sin()` to oscillate position between -1 and 1 on an axis. The text is a set of personal insecurities about imposter syndrome at ITP. | https://editor.p5js.org/ryannlynnmurphy/full/JOQXoJilw |
-| **Random-color responsive cone brush** | Mouse-following brush that paints fractal-like images. Began as an attempt at a snake.io-style snake that follows the mouse. | https://editor.p5js.org/ryannlynnmurphy/sketches/gEJj9mVQr |
-| **Growing pac-man** | A self-moving character that grows each time it leaves the canvas. Adapted from the Getting Started with p5.js motion example, using conditionals. | https://editor.p5js.org/ryannlynnmurphy/sketches/CKD-RytT0 |
-
-## Techniques
-
-- **Text primitives** (`text()`, `textSize()`, etc.)
-- **`sin()` for shaking**: a value that continuously approaches a number between -1 and 1 can be added to a position to make something jitter or sway.
-- **Conditionals** for edge detection (the pac-man grows when it goes off-canvas).
-- **Mouse input** for the brushes.
-
-## Reference
-
-- Getting Started with p5.js example code, `08_Motion/Ex_08_04.js`: https://github.com/lmccart/gswp5.js-code/blob/master/08_Motion/Ex_08_04.js
-
-## What was learned
-
-Making something that moves by itself was the hardest part; the course videos and the example repository were the way in.
-
-## Source code
-
-The sketch source is not in this repository yet. To bring it in, open each sketch in the p5.js editor, copy `sketch.js`, and save it in this folder (for example `ryann-paint.js`, `shaking-text.js`, `cone-brush.js`, `growing-pacman.js`).
-
----
-
-## Original post (verbatim)
-
-> Text, code and images below are reproduced as originally published on Substack. Only the page chrome (comments, recommendations, footer) was removed.
+Introduction to Computational Media (ICM), 2026-09-28
 
 There’s nothing like spending a rainy weekend in your childhood bedroom coding. As my parents and I brave the storm I took to p5.js to settle my nerves. I really do love coding. Ever since I realized that coding is kind of like writing and has tremendous political power, I was hooked. Truly the architecture in which things things are built is more immediately important than the way we govern them. Anyway. Another week closer to taking down the big tech oligopoly ushering in gay space communism with p5.js.
 
@@ -62,3 +19,9 @@ This was the [github](https://github.com/lmccart/gswp5.js-code/blob/master/08_Mo
 I had a lot of fun coding this week and I look forward to coding again his next week. 
 
 ![](./images/1dc59a5e-6e87-4d8c-ae53-1198123a5087_5712x4284.jpg)
+
+## Notes
+
+- Four sketches in the p5.js web editor: ryann paint, shaking text, cone brush, growing pac-man.
+- Shaking uses `sin()` added to a position; the pac-man grows with a conditional when it leaves the canvas.
+- Based on the Getting Started with p5.js example `08_Motion/Ex_08_04.js`: https://github.com/lmccart/gswp5.js-code/blob/master/08_Motion/Ex_08_04.js

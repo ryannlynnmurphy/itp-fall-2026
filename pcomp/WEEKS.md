@@ -25,19 +25,19 @@ Syllabus: INPUT -> COMPUTATION -> OUTPUT, breadboard layouts, care of the Nano 3
 
 ## Week 2 (Sep 15): electricity and basic circuits
 
-- **Post:** [First circuits](./week-02-electricity-and-basic-circuits/01-first-circuits) (Substack, 2026-09-15, "itp week two")
+- **Work:** [First circuits](./week-02-electricity-and-basic-circuits/01-first-circuits) (2026-09-15)
 - **Labs:** Electronics (done), Setting Up A Breadboard (done), Switches and Pushbuttons (done), Components (question only), Digital Input and Output (partly done)
 - **Outcome:** LED and resistor circuits worked; the button circuit took about 3 hours and was fixed by the voltage regulator. Two LEDs, three buttons, potentiometer and motor were not finished.
 
 ## Week 3 (Sep 22): digital input and output
 
-- **Post:** [Analog input LED dimmer](./week-03-digital-input-output/02-analog-input-led-dimmer) (Substack, 2026-09-22, "physical computing week three")
+- **Work:** [Analog input LED dimmer](./week-03-digital-input-output/02-analog-input-led-dimmer) (2026-09-22)
 - **Labs:** Analog In with an Arduino (upload failed at the time)
 - **Note:** the syllabus covers digital I/O this week, but the post is the potentiometer and LED lab, which is the analog topic in week 4. The likely cause of the failed upload was the wrong board selected in the IDE (see the project README).
 
 ## Week 4 (Sep 29): analog input and PWM
 
-- **Post:** [Arduino fundamentals, OLED, motors](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) (Substack, 2026-09-29)
+- **Work:** [Arduino fundamentals, OLED, motors](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) (2026-09-29)
 - **Labs:** OLED Screen Display using I2C (done), motors (not working; the lab is not named)
 - **Outcome:** previous labs working; OLED fixed by installing libraries; motors failed without the correct motor board.
 
@@ -51,14 +51,14 @@ No post.
 
 ## Week 7 (Oct 20): midterm
 
-- **Post:** [Bubble machine (midterm)](./week-07-midterm/04-bubble-machine-midterm) (Substack, 2026-10-20, group project with Hailey and Grace)
+- **Work:** [Bubble machine (midterm)](./week-07-midterm/04-bubble-machine-midterm) (2026-10-20, group project with Hailey and Grace)
 - **Labs used:** Servo Motor Control, Sensor Change Detection
 - **Also:** [Serial part 2](./week-07-midterm/05-serial-arduino-p5-part-2), the second half of the Nov 10 post.
 - **Outcome:** microphone-triggered servo bubble machine plus a separate remote wand. Projector idea postponed.
 
 ## Week 8 (Oct 27): serial communication
 
-Syllabus: midterm documentation and blog update due. Work: [Serial part 1](./week-08-serial-communication/05-serial-arduino-p5-part-1), the first half of the Nov 10 post. The tracking sheet also has a Feedback column (midterm feedback form), which is not in the repo.
+Syllabus: midterm documentation and blog update due. Work: [Serial part 1](./week-08-serial-communication/05-serial-arduino-p5-part-1), the first half of my Nov 10 write-up. The tracking sheet also has a Feedback column (midterm feedback form), which is not in the repo.
 
 ## Week 9 (Nov 3): serial, UART
 

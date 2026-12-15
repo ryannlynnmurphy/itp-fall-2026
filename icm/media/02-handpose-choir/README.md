@@ -6,7 +6,6 @@
 | **Term** | Fall 2026, NYU ITP |
 | **Unit** | Sound |
 | **Date** | 2026-12-06 |
-| **Original post** | none; this folder documents my code |
 
 ## Summary
 

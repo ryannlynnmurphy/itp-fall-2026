@@ -1,62 +1,8 @@
 # Build a tree: objects, arrays, loops and functions
 
-| | |
-|---|---|
-| **Course** | Introduction to Computational Media (ICM) |
-| **Term** | Fall 2026, NYU ITP |
-| **Date** | 2026-11-02 |
-| **Original post** | arrays & objects & midterms & pixels: turning over a new leaf (Substack, Nov 2, 2026) |
+Introduction to Computational Media (ICM), 2026-11-02
 
-## Summary
-
-Resubmission of the arrays assignment (the original was missed because of medical issues). It reuses the character and world from a 2D side-scroller in progress and repurposes them into a small interactive piece where **each mouse click places the next block of a tree**. The assignment goals were to use objects, arrays, loops, and functions.
-
-- **Code:** [`sketch.js`](./sketch.js)
-
-## How to run
-
-1. Open https://editor.p5js.org/, new sketch, paste in `sketch.js`, press play.
-2. **Click** to add the next tree block (leaves first, then the trunk).
-3. **A / D** move the character left and right. **Space** jumps.
-
-## How it works
-
-| Concept | Where it is used |
-|---------|------------------|
-| **Objects** | `grass`, `dirt`, `stone`, `sun` are objects with `x, y, w, h, color`. |
-| **Array of objects** | `tree` holds 8 block objects: 6 leaf squares (green) and 2 trunk blocks (brown). |
-| **Loop** | `drawTree()` uses a `for` loop from `0` to `placedBlocks` and draws `tree[i]` each frame. |
-| **State counter** | `placedBlocks` starts at 0. `mousePressed()` increments it up to `tree.length`, which reveals one more block per click. |
-| **Functions** | `drawWorld`, `drawTree`, `drawPlayer`, `movePlayer`, `applyGravity`, `jumpPlayer`, plus the p5 handlers `keyPressed`, `keyReleased`, `mousePressed`. |
-| **Physics** | `velocityY` increases by `gravity` (0.5) each frame; landing at `groundY - playerHeight` zeroes velocity and sets `onGround`. |
-| **Input** | `keyPressed` / `keyReleased` set `movingLeft` / `movingRight` flags; `movePlayer` moves by `playerSpeed` (4). |
-
-## Known bug: the character will not stop jumping
-
-This is the open problem from the post, and the cause is visible in the code: **`draw()` calls `jumpPlayer()` on every frame**. `jumpPlayer()` launches a jump whenever `onGround` is true, and `applyGravity()` sets `onGround = true` on landing, so the character re-jumps the instant it lands.
-
-The likely fix is to delete the `jumpPlayer();` line from `draw()`. The Space key already calls `jumpPlayer()` from `keyPressed`, so jumping would then happen only on demand. The code in this repo is left exactly as submitted.
-
-## Next steps (from the post)
-
-- Fix the jumping bug.
-- Place tree blocks where the user clicks, instead of at fixed positions.
-- Draw the player with arrays and objects.
-
-## What was learned
-
-Drawing with `for` loops: the previous sketch did not use loops for drawing.
-
----
-
-## Original post (verbatim)
-
-> Text and code below are reproduced as originally published on Substack. Only the page chrome (comments, recommendations, footer) was removed.
-
-**arrays & objects & midterms & pixels**
-*turning over a new leaf*
-
-ryann, Nov 02, 2026
+Code: [`sketch.js`](./sketch.js)
 
 Last week I was having some medical issues, so I couldn’t turn in my arrays project.
 
@@ -238,3 +184,9 @@ function drawTree(){
 ```
 
 This project taught me a lot about drawing with for loops, as the last sketch did not use loops for drawing. If I had more time I would go back and fix that bug, make the objects draw depending on where I clicked vs. in deterministic positions, and draw the player with arrays and objects.
+
+## Notes
+
+- Click adds the next tree block, A / D move, Space jumps.
+- The jumping bug is `jumpPlayer()` being called from `draw()` every frame. Removing that line should fix it.
+- Next: place blocks where I click, and draw the player with arrays and objects.

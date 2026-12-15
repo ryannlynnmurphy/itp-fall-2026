@@ -1,6 +1,6 @@
 # PComp labs, one by one
 
-Every individual lab from the [course lab list](https://itp.nyu.edu/physcomp/labs/), in the course's order, with what my posts say about it. **Date** is the day the Substack post covering it was published, not necessarily the class-site submission date. *(inferred)* means the post describes the work without naming the lab, so I matched it. Please correct anything wrong.
+Every individual lab from the [course lab list](https://itp.nyu.edu/physcomp/labs/), in the course's order, with what I did for each. **Date** is the day I wrote about it, not necessarily the class-site submission date.
 
 Labs the course lists under more than one heading (the I2C, OLED, servo, stepper and IMU labs) appear once, in the first place they show up.
 

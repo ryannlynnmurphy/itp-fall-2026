@@ -1,58 +1,8 @@
 # Minecraft-inspired platformer (beginnings)
 
-| | |
-|---|---|
-| **Course** | Introduction to Computational Media (ICM) |
-| **Term** | Fall 2026, NYU ITP |
-| **Date** | 2026-10-19 |
-| **Original post** | i made a fun sketch / beginnings of a game: i love platformers. (Substack, Oct 19, 2026) |
+Introduction to Computational Media (ICM), 2026-10-19
 
-## Summary
-
-The start of a side-scrolling platformer in p5.js, heavily inspired by Minecraft: a layered world (grass, dirt, stone), a tree, a sun, and a blocky player you can move and jump. This is the project that was later reused for the [Nov 2 tree-building assignment](../06-arrays-objects-build-a-tree).
-
-- **Code:** [`sketch.js`](./sketch.js)
-
-## How to run
-
-Paste `sketch.js` into https://editor.p5js.org/ and press play. **A / D** move left and right; **Space** jumps.
-
-## How it works
-
-| Part | Behavior |
-|------|----------|
-| World | `drawWorld()` calls `drawGrass`, `drawDirt`, `drawStone`, `drawTree`, `drawSun`, each its own function drawing rectangles or an ellipse from positional variables. |
-| Player | `drawPlayer()` builds the character from rectangles (body, hair, face, shoes, eyes, buttons) offset from `playerX`, `playerY`. |
-| Horizontal movement | `keyPressed` / `keyReleased` set `movingLeft` / `movingRight`; `movePlayer()` shifts `playerX` by `playerSpeed` (4) per frame while a flag is on. |
-| Jump | Pressing Space calls `jumpPlayer()`, which, only if `onGround`, sets `velocityY = jumpStrength` (-10). |
-| Gravity | Every frame `applyGravity()` adds `gravity` (0.5) to `velocityY`, moves `playerY` by `velocityY`, and stops the player at `groundY - playerHeight`, resetting velocity and `onGround`. |
-
-### About `velocityY` (a question from the post)
-
-The post says it is not clear what the velocity value does and guesses it tracks how far the player is from the ground. It is actually the player's **vertical speed in pixels per frame**, not a distance:
-
-- Negative means moving **up** (y grows downward in p5), so `jumpStrength = -10` launches the player upward at 10 px per frame.
-- Each frame gravity adds 0.5, so the upward speed shrinks, reaches zero at the top of the jump, then turns positive and the player falls faster.
-- The position then changes by that speed (`playerY = playerY + velocityY`), and landing sets the speed back to 0.
-
-## Process
-
-The only thing that needed Googling was the keyboard control functions. The post's takeaway: functions were "a beautiful way to express myself and organize my code."
-
-## Notes
-
-Here the jump only fires on Space. In the later Nov 2 version `jumpPlayer()` was also called from `draw()`, which caused the constant jumping bug.
-
----
-
-## Original post (verbatim)
-
-> Text and code below are reproduced as originally published on Substack. Only the page chrome (comments, recommendations, footer) was removed.
-
-**i made a fun sketch / beginnings of a game**
-*i love platformers.*
-
-ryann, Oct 19, 2026
+Code: [`sketch.js`](./sketch.js)
 
 This week I made the begins of a platformer on p5.js that is heavily inspired by minecraft.
 
@@ -236,3 +186,9 @@ function keyReleased(event) {
 The one thing that I needed to google was the specific functions of the controls and I’m not quite sure I really understand what the velocity metric is doing. I’m pretty sure it tracks where the jump is in the air, how far it is from the ground.
 
 Overall functions were a beautiful way for me to express myself and organize my code.
+
+## Notes
+
+- A / D move, Space jumps.
+- `velocityY` is vertical speed in pixels per frame. Negative is up, and gravity adds 0.5 each frame.
+- This became the base for the Nov 2 tree project.

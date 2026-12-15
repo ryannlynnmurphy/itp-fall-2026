@@ -1,70 +1,8 @@
 # Spy hole: webcam revealed through a clipped circle
 
-| | |
-|---|---|
-| **Course** | Introduction to Computational Media (ICM) |
-| **Term** | Fall 2026, NYU ITP |
-| **Date** | 2026-11-16 |
-| **Original post** | becoming a manipulator: messing around with videos and images in p5.js (Substack, Nov 16, 2026) |
+Introduction to Computational Media (ICM), 2026-11-16
 
-## Summary
-
-Unit on loading and manipulating video and images in p5.js. Two small projects came out of it. The documented one is **spy hole**: an interactive piece inspired by the James Bond gun-barrel title sequence. Click anywhere on the black canvas and a circle opens at that point, revealing the live webcam feed. Click again to close it.
-
-- **Code:** [`sketch.js`](./sketch.js)
-
-The other project (an iteration on an in-class exercise, used as a phone background) is not documented here; the original post does not include its code or a link.
-
-## How to run
-
-1. Open https://editor.p5js.org/, new sketch, paste in `sketch.js`.
-2. Press play and **allow camera access** when the browser asks.
-3. Click the canvas to open the spy hole at the cursor. Click again to close it.
-
-## How it works
-
-| Part | Behavior |
-|------|----------|
-| `setup()` | Creates a 1280×720 canvas, starts `createCapture(VIDEO)` at 1280×720, and hides the default video element so the feed is only drawn through the canvas. |
-| `draw()` | Paints a black background every frame. If `visible` is true, it eases `holeSize` toward 100 with `lerp(holeSize, 100, 0.1)` (the hole shrinks from 500 down to 100, like the barrel closing in). |
-| Clip step | Inside `push()` / `pop()`, `clip(drawHole)` restricts drawing to the circle, then `image(webcam, 0, 0, width, height)` draws the full webcam frame, so only the part inside the circle shows. `pop()` removes the clip for the next frame. |
-| `drawHole()` | Draws the circle at `holeX, holeY` with diameter `holeSize`. This is the mask shape. |
-| `mousePressed()` | Toggles `visible`. When turning on, it records the click position in `holeX, holeY` and resets `holeSize` to 500. |
-
-The webcam appears to be *behind* the black background, but in the code it is drawn **on top** and masked. This is the key trick of the piece.
-
-## Process and what did not work
-
-| Attempt | Result |
-|---------|--------|
-| Put the webcam layer actually behind the background | Abandoned; this was the original goal and cost the most time. |
-| Draw a draggable rectangle over the webcam | First version; worked but was not the effect wanted. |
-| Build a mask from `for` loops of rectangles | "Did not work." |
-| p5's mask tool | "Also not working." |
-| `clip()` | Worked, and was simple to use. |
-
-## Observations on the code as posted
-
-- Clicking a second time hides the hole; there is no fade-out, it just disappears.
-- Despite the post's comment "smoothly make the hole bigger", `lerp` here moves the size from 500 **down** to 100, so the hole shrinks onto the click point.
-- `holeX` / `holeY` start at 360 but are always overwritten on the first click.
-
-## Media
-
-Inspiration: a still from the James Bond gun-barrel title sequence (from a Network9 article).
-
-![Gun-barrel still used as inspiration](./images/41487b1c-9eb9-4dda-af72-93251cf1591f_537x388.webp)
-
----
-
-## Original post (verbatim)
-
-> Text and code below are reproduced as originally published on Substack. Only the page chrome (comments, recommendations, footer) was removed.
-
-**becoming a manipulator**
-*messing around with videos and images in p5.js*
-
-ryann, Nov 16, 2026
+Code: [`sketch.js`](./sketch.js)
 
 This week we messed around with loading and manipulating videos and images in p5.js. I made two projects over the last two weeks that are relatively simple but bring me a lot of joy. The first is an iteration on something we made in class which I will not bore you with, but it is my favorite thing I’ve made in p5.js like I literally made it my phone background.
 
@@ -153,3 +91,14 @@ function mousePressed(){
 
 }
 ```
+
+
+## Media
+
+![Gun-barrel still used as inspiration](./images/41487b1c-9eb9-4dda-af72-93251cf1591f_537x388.webp)
+
+## Notes
+
+- Click the canvas to open the hole, click again to close it. Allow camera access.
+- The webcam is drawn on top of the black background and masked with `clip()`, so it looks like it's behind it.
+- `lerp` shrinks the hole from 500 to 100 rather than growing it.

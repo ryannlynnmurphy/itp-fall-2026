@@ -1,6 +1,6 @@
 # ITP Fall 2026
 
-Project documentation for my first semester in NYU ITP, from my weekly Substack ([ryannlynn.substack.com](https://ryannlynn.substack.com)) posts.
+Project documentation for my first semester at NYU ITP.
 
 ## Courses
 

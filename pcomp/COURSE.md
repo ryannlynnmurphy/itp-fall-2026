@@ -11,7 +11,7 @@
 
 ## Documentation requirement
 
-From the syllabus: document progress in a regular blog. At a minimum, summarize insights and questions from each week's lab, and thoroughly document production projects and technical research. This repository is that documentation, converted from the weekly Substack posts.
+From the syllabus: document progress in a regular blog. At a minimum, summarize insights and questions from each week's lab, and thoroughly document production projects and technical research. This repository is that documentation.
 
 ## Class-by-class topics and where this repo covers them
 

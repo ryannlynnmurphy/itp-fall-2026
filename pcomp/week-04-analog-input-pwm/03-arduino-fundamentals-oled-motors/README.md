@@ -1,60 +1,6 @@
 # Arduino fundamentals, OLED display, and the motor problem
 
-| | |
-|---|---|
-| **Course** | Physical Computing (PComp) |
-| **Term** | Fall 2026, NYU ITP |
-| **Date** | 2026-09-29 |
-| **Original post** | [im a physician... i mean a physicist... i mean a computer scientist... i mean a playwright, performer, interactive designer, magician, model, your mom's best friend, and experimental artist.](https://ryannlynn.substack.com/p/im-a-physician-i-mean-a-physicist) |
-
-## Summary
-
-Breakthrough week for Physical Computing: the previous week's labs and this week's labs all worked on the breadboard and Arduino, **except motors**. Also got an OLED display running.
-
-## Status by component
-
-| Component | Status | Notes |
-|-----------|--------|-------|
-| Last week's labs | Working | |
-| This week's labs | Working | |
-| OLED display | Working | Initial trouble fixed by installing the required **libraries and dependencies** |
-| Motors | **Not working** | Did not have the correct **motor board**; attempted to reprogram and work out the breakouts without success |
-
-## What was learned
-
-- Power, ground and resistance fundamentals (previously seen in high-school physics) are now being applied hands-on.
-- Keeping the Arduino **pin diagram** stuck to the kit speeds up wiring.
-- Library and dependency installation is the first thing to check when a display does not initialize.
-
-## Troubleshooting log
-
-| Symptom | Cause / fix |
-|---------|-------------|
-| OLED display not working | Install the display's libraries and their dependencies in the Arduino IDE, then it worked. |
-| Motor not spinning | Wrong or missing motor driver board. Obtain the correct board and wire through it rather than driving the motor from the Arduino pin directly. |
-
-## Next steps (from the post)
-
-- Consider *Electronics for Inventors* (building my own microcontroller circuits)
-- Take *Tiny ML*
-
-## Media
-
-![Breadboard with the Nano 33 IoT, the lab open on the laptop](./images/d5b5e42e-ad0c-4442-aa.jpg)
-
-[Video: pressing the button to light the LED](./videos/button-led.mp4)
-
-[Video: the LED lit on the breadboard](./videos/led-on-breadboard.mp4)
-
-[Video: turning the potentiometer to dim the LED](./videos/pot-dimming-led.mp4)
-
-[Video: the OLED showing seconds and the sensor value](./videos/oled-sensor-readout.mp4)
-
----
-
-## Original post (verbatim)
-
-> Text, code and images below are reproduced as originally published on Substack. Only the page chrome (comments, recommendations, footer) was removed.
+Physical Computing (PComp), 2026-09-29
 
 Being an experimental artist means doing experiments! 
 
@@ -73,3 +19,19 @@ To be honest, last week I cried in the bathroom before class. Pcomp felt impossi
 Yay! 
 
 ![](./images/d5b5e42e-ad0c-4442-aa.jpg)
+
+
+## Media
+
+[Video: pressing the button to light the LED](./videos/button-led.mp4)
+
+[Video: the LED lit on the breadboard](./videos/led-on-breadboard.mp4)
+
+[Video: turning the potentiometer to dim the LED](./videos/pot-dimming-led.mp4)
+
+[Video: the OLED showing seconds and the sensor value](./videos/oled-sensor-readout.mp4)
+
+## Notes
+
+- Last week's and this week's labs worked. The OLED worked after installing its libraries. Motors didn't, since I didn't have the right motor board.
+- Next: Electronics for Inventors and Tiny ML.
