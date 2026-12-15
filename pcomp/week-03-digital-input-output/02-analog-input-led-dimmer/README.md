@@ -41,13 +41,13 @@ Physical Computing lab: read a potentiometer on an Arduino analog pin and use it
 
 **Status: unresolved** at the time of writing.
 
-**Likely cause, from the course syllabus:** the class board is the **Nano 33 IoT**, which has a different processor (SAMD21, 256 KB flash, 32 KB RAM) and uploads without avrdude. The post's compile output reports 30720 bytes of flash and 2048 bytes of RAM, which is an ATmega328 board such as a classic Nano or Uno, and `programmer is not responding` / `not in sync` are avrdude (AVR) messages. So the IDE was almost certainly set to the wrong board. In the Arduino IDE, choose *Tools > Board* and select **Arduino Nano 33 IoT** (install the *Arduino SAMD Boards* core if it is not listed), then pick its port. This is an inference from the output, not something confirmed on your machine.
+**Likely cause, from the course syllabus:** the class board is the **Nano 33 IoT**, which has a different processor (SAMD21, 256 KB flash, 32 KB RAM) and uploads without avrdude. The post's compile output reports 30720 bytes of flash and 2048 bytes of RAM, which is an ATmega328 board such as a classic Nano or Uno, and `programmer is not responding` / `not in sync` are avrdude (AVR) messages. So the IDE was almost certainly set to the wrong board. In the Arduino IDE, choose *Tools > Board* and select **Arduino Nano 33 IoT** (install the *Arduino SAMD Boards* core if it is not listed), then pick its port. This is an inference from the output, not something I confirmed.
 
 Ideas to try next (not from the original post): swap the USB cable for a known data cable, confirm the board and processor under *Tools*, check Device Manager for the board's COM port appearing and disappearing when plugged in, and try a different USB port.
 
 ## Reflection
 
-The post is frank that the lab was hard and that AI help (Gemini) was used for debugging but did not solve it.
+The lab was hard, and debugging it, even with outside help, did not solve it.
 
 ---
 

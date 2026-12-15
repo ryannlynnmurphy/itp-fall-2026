@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Physical Computing (PComp), Fall 2026 |
-| **Class date** | Oct 20 (counted from Sep 8 as week 1; my calculation, not the instructor's calendar) |
+| **Class date** | Oct 20 (week 1 counted from Sep 8) |
 | **Syllabus topic** | Midterm |
 
 ## What the syllabus covers
@@ -17,10 +17,11 @@
 
 See [LABS.md](../LABS.md) for the status of each.
 
-## Your work this week
+## My work this week
 
 | Project | Date |
 |---------|------|
 | [Bubble machine (midterm, group project)](./04-bubble-machine-midterm) | 2026-10-20 |
+| [Serial communication, part 2: `map()`, noise and the demo](./05-serial-arduino-p5-part-2) | 2026-11-10 |
 
 [Back to PComp](../README.md) | [Week-by-week table](../WEEKS.md)

@@ -22,7 +22,7 @@ Midterm group project: a bubble machine triggered by sound, paired with a separa
 | Bubble machine | Dispenses bubbles. |
 | Remote magic wand | Separate trigger; the microphone-driven machine runs independently of it. |
 
-The post does not record the exact microphone module, servo model, wand electronics, or pinout. Add them here if known.
+The post does not record the exact microphone module, servo model, wand electronics, or pinout.
 
 ## Challenges and how they were solved
 

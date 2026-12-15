@@ -35,16 +35,12 @@ Breakthrough week for Physical Computing: the previous week's labs and this week
 
 ## Next steps (from the post)
 
-- Consider *Electronics for Inventors* (building your own microcontroller circuits)
+- Consider *Electronics for Inventors* (building my own microcontroller circuits)
 - Take *Tiny ML*
 
 ## Media
 
 - `images/` contains the photo from the post.
-
-## Not recorded in the original post
-
-Exact OLED model, library names, and the motor board part number were not written down. Add them if known.
 
 ---
 

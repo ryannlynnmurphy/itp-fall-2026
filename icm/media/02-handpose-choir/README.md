@@ -6,7 +6,7 @@
 | **Term** | Fall 2026, NYU ITP |
 | **Unit** | Sound |
 | **Date** | 2026-12-06 |
-| **Original post** | none saved yet; this folder is documentation of the code you sent |
+| **Original post** | none; this folder documents my code |
 
 ## Summary
 
@@ -61,7 +61,7 @@ Triads taken from a note-frequency chart, as frequencies in Hz.
 | `getLoudness(pointer)` | Maps the fingertip's x from 0 to `width` onto 0.05 to 0.3. |
 | `playChord(loudness)` | For each of the three oscillators, sets its frequency to that note of the current chord and its amplitude to the loudness. |
 
-## Observations on the code as written
+## Things I'd change
 
 - **Sound keeps playing when the hand leaves.** The oscillators are only updated inside `if (hands.length > 0)`. There is no `else`, so when you drop your hand the choir holds the last chord at the last volume. Adding an `else` that ramps `amp(0)` would make it go silent.
 - **`pickChord` always returns the same value.** Both branches return the chord the finger is pointing at (`int(heightPick)` or `currentChord`, which are equal in the else case), so the `if` is redundant and the function could just `return int(heightPick)`. It works either way.
@@ -74,8 +74,4 @@ Triads taken from a note-frequency chart, as frequencies in Hz.
 - Structure and hand drawing are based on the **ml5 handPose example**: https://editor.p5js.org/ml5/sketches/QGH3dwJ1A
 - Keypoint numbering: https://docs.ml5js.org/assets/handpose-keypoints-map.png
 - Note frequencies: a note-frequency chart from Produce Like A Pro (link in the code comment).
-- **Google Gemini** helped with the `pickChord` function. This is noted at the bottom of the code, as the course AI statement asks.
-
-## Not recorded
-
-A screenshot or screen recording of it running, and any written reflection. Add them here, or send the Substack post and I will add it verbatim.
+- I used Google Gemini to help with the `pickChord` function. It's noted at the bottom of the code, as the course AI statement asks.

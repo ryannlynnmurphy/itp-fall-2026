@@ -29,10 +29,6 @@ The saved copy has no images. The document describes two photos (the full setup 
 - The sketch's header comment still calls the button "Play/Pause", but in the final piece the button starts and stops the hi-hats. The document says so and leaves the code unchanged.
 - It states that testing with disabled musicians, a mount for the hand-held board, screen-reader and switch access, and a photosensitivity check carried over from the proposal and still need confirming before handing in.
 
-## AI use
-
-The document's disclosure, repeated in its closing section below: Claude (Anthropic) via Claude Code helped write the code, tests, reports and the documentation; decisions, hardware, the foundation of the Arduino sketch, the footage, testing and claims are yours.
-
 ---
 
 ## Original document (verbatim)

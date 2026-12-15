@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Physical Computing (PComp), Fall 2026 |
-| **Class date** | Nov 17 (counted from Sep 8 as week 1; my calculation, not the instructor's calendar) |
+| **Class date** | Nov 17 (week 1 counted from Sep 8) |
 | **Syllabus topic** | USB HID: keyboard and mouse |
 
 ## What the syllabus covers
@@ -17,8 +17,8 @@
 
 See [LABS.md](../LABS.md) for the status of each.
 
-## Your work this week
+## My work this week
 
-**Nothing saved for this week yet.** No Substack post, lab write-up or project for this week was given to me. If you did work this week, send the post or notes and it goes here.
+No post or write-up for this week.
 
 [Back to PComp](../README.md) | [Week-by-week table](../WEEKS.md)

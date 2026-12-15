@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Physical Computing (PComp), Fall 2026 |
-| **Class date** | Sep 29 (counted from Sep 8 as week 1; my calculation, not the instructor's calendar) |
+| **Class date** | Sep 29 (week 1 counted from Sep 8) |
 | **Syllabus topic** | Analog input and PWM |
 
 ## What the syllabus covers
@@ -15,11 +15,11 @@
 
 - Analog In with an Arduino
 - Tone Output Using An Arduino
-- OLED Screen Display using I2C (your project used it)
+- OLED Screen Display using I2C (my project used it)
 
 See [LABS.md](../LABS.md) for the status of each.
 
-## Your work this week
+## My work this week
 
 | Project | Date |
 |---------|------|

@@ -2,7 +2,7 @@
 
 Columns from the class tracking sheet: Blog, Week 1, Week 2, Week 3, MidTerms, Feedback, Week 7, Week 8, Proposal, Week 12. This maps each one to what is in this repo.
 
-Class is on Tuesdays. Week dates below are counted from Sep 8 as week 1, which matches your posts ("week two" on Sep 15, "week three" on Sep 22) and the Oct 20 midterm post. Treat the dates as my calculation, not the instructor's calendar.
+Class is on Tuesdays. Week dates below are counted from Sep 8 as week 1, which matches my posts ("week two" on Sep 15, "week three" on Sep 22) and the Oct 20 midterm post. The dates are counted from the first class, not taken from the instructor's calendar.
 
 | Column | Class date | In this repo | Link |
 |--------|-----------|--------------|------|
@@ -22,6 +22,6 @@ Class is on Tuesdays. Week dates below are counted from Sep 8 as week 1, which m
 | Post | Date | Why |
 |------|------|-----|
 | [Arduino fundamentals, OLED, motors](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) | 2026-09-29 | Week 4. No Week 4 column. |
-| [Serial: Arduino and p5.js](./week-10-proposals-i2c-spi/05-serial-arduino-p5) | 2026-11-10 | Week 10. Make-up work for the serial labs. |
+| [Serial: Arduino and p5.js, part 1](./week-08-serial-communication/05-serial-arduino-p5-part-1) | 2026-11-10 | Week 10. Make-up work for the serial labs. |
 
 If a column should point at a different post, tell me which and I will move it.

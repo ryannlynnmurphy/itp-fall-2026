@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Course** | Physical Computing (PComp), Fall 2026 |
-| **Class date** | Sep 15 (counted from Sep 8 as week 1; my calculation, not the instructor's calendar) |
+| **Class date** | Sep 15 (week 1 counted from Sep 8) |
 | **Syllabus topic** | Electricity and basic circuits |
 
 ## What the syllabus covers
@@ -19,7 +19,7 @@
 
 See [LABS.md](../LABS.md) for the status of each.
 
-## Your work this week
+## My work this week
 
 | Project | Date |
 |---------|------|

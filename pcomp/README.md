@@ -10,9 +10,9 @@ Weekly labs and projects, Fall 2026. **[WEEKS.md](./WEEKS.md) breaks everything 
 4. [Analog input and PWM](./week-04-analog-input-pwm) (Sep 29) : Arduino fundamentals, OLED, motors
 5. [Soldering, connectors, enclosures](./week-05-soldering-connectors) (Oct 6) : no work saved
 6. [Motors](./week-06-motors) (Oct 13) : no work saved
-7. [Midterm](./week-07-midterm) (Oct 20) : Bubble machine
-8. [Serial communication](./week-08-serial-communication) (Oct 27) : no work saved
+7. [Midterm](./week-07-midterm) (Oct 20) : Bubble machine, serial part 2
+8. [Serial communication](./week-08-serial-communication) (Oct 27) : Serial part 1
 9. [Serial: UART](./week-09-serial-uart) (Nov 3) : no work saved
-10. [Final proposals, I2C, SPI](./week-10-proposals-i2c-spi) (Nov 10) : Serial: Arduino and p5.js, NeuroTone proposal
-11. [USB HID: keyboard and mouse](./week-11-usb-hid) (Nov 17) : no work saved
+10. [Final proposals, I2C, SPI](./week-10-proposals-i2c-spi) (Nov 10) : NeuroTone proposal
+11. [USB HID: keyboard and mouse](./week-11-usb-hid) (Nov 17) : Hypercinema video project, NeuroTone final
 12. [Final project](./week-12-final-project) (Nov 24) : NeuroTone final

@@ -24,8 +24,8 @@ From the syllabus: document progress in a regular blog. At a minimum, summarize 
 | 05 | Soldering, connectors, enclosures | |
 | 06 | Motors: servo, DC, stepper; `map()` | [Arduino fundamentals, OLED, motors](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors), [Bubble machine](./week-07-midterm/04-bubble-machine-midterm) (servo) |
 | 07 | Midterm: document the project and update the blog | [Bubble machine (midterm)](./week-07-midterm/04-bubble-machine-midterm) |
-| 08 | Serial communication: `Serial.begin/write/print/println/read`; Arduino to p5.js | [Serial: Arduino and p5.js](./week-10-proposals-i2c-spi/05-serial-arduino-p5) |
-| 09 | Serial: UART, `Serial` (USB) vs `Serial1` (RX/TX pins) | [Serial: Arduino and p5.js](./week-10-proposals-i2c-spi/05-serial-arduino-p5) |
+| 08 | Serial communication: `Serial.begin/write/print/println/read`; Arduino to p5.js | [Serial: Arduino and p5.js, part 1](./week-08-serial-communication/05-serial-arduino-p5-part-1) |
+| 09 | Serial: UART, `Serial` (USB) vs `Serial1` (RX/TX pins) | [Serial: Arduino and p5.js, part 1](./week-08-serial-communication/05-serial-arduino-p5-part-1) |
 | 10 | Final proposals; I2C and SPI | The OLED in [project 03](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) is an I2C/SPI-style device |
 | 11 | USB HID: keyboard and mouse | |
 
@@ -47,6 +47,6 @@ Lab pages: https://itp.nyu.edu/physcomp/labs/. The labs are meant to be done bef
 | [Analog input LED dimmer](./week-03-digital-input-output/02-analog-input-led-dimmer) | *Lab: Analog In with an Arduino* |
 | [Arduino fundamentals, OLED, motors](./week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) | *Lab: OLED Screen Display using I2C*; motors: *Lab: Servo Motor Control with an Arduino*, *Lab: Using a Transistor to Control a High Current Load*, *Lab: DC Motor Control Using an H-Bridge* |
 | [Bubble machine (midterm)](./week-07-midterm/04-bubble-machine-midterm) | *Lab: Servo Motor Control with an Arduino*, *Lab: Sensor Change Detection* (thresholds) |
-| [Serial: Arduino and p5.js](./week-10-proposals-i2c-spi/05-serial-arduino-p5) | *Lab: Intro to Asynchronous Serial Communications*, *Lab: Serial Input to p5.js Using the p5.webserial Library*, *Lab: Serial Output From p5.js Using the p5.webserial Library*, *Lab: Two-Way (Duplex) Serial Communication Using An Arduino and the p5.webserial Library* |
+| [Serial: Arduino and p5.js, part 1](./week-08-serial-communication/05-serial-arduino-p5-part-1) | *Lab: Intro to Asynchronous Serial Communications*, *Lab: Serial Input to p5.js Using the p5.webserial Library*, *Lab: Serial Output From p5.js Using the p5.webserial Library*, *Lab: Two-Way (Duplex) Serial Communication Using An Arduino and the p5.webserial Library* |
 
 The Nov 10 project's "texietalkies" are the duplex lab: sending data both ways between the Arduino and p5.js. The one-port-at-a-time problem comes from the browser (WebSerial) holding the port, so the Arduino IDE cannot upload while the p5 sketch is connected. Disconnect in p5 first.

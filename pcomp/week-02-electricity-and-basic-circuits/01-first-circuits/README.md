@@ -52,10 +52,6 @@ Time management was the limiting factor: the lab was started late in the week. L
 
 - `images/` contains the photos from the post. A video of the second circuit was mentioned in the post but was not included in the saved export.
 
-## Not recorded in the original post
-
-Component values (resistor ohms, LED color, regulator model) were not written down. Add them here if you have them.
-
 ---
 
 ## Original post (verbatim)

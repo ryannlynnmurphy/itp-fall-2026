@@ -1,6 +1,6 @@
 # ITP Fall 2026
 
-Project documentation for my first semester in NYU ITP, converted from my weekly Substack ([ryannlynn.substack.com](https://ryannlynn.substack.com)) posts. Every project folder keeps the **original post text verbatim** and adds structured documentation: summary, materials, code, how it works, troubleshooting, and reflection.
+Project documentation for my first semester in NYU ITP, from my weekly Substack ([ryannlynn.substack.com](https://ryannlynn.substack.com)) posts. Every project folder keeps the **original post text verbatim** and adds structured documentation: summary, materials, code, how it works, troubleshooting, and reflection.
 
 ## Courses
 
@@ -19,7 +19,8 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | 2026-09-22 | [Analog input: potentiometer-controlled LED](./pcomp/week-03-digital-input-output/02-analog-input-led-dimmer) |
 | 2026-09-29 | [Arduino fundamentals, OLED display, and the motor problem](./pcomp/week-04-analog-input-pwm/03-arduino-fundamentals-oled-motors) |
 | 2026-10-20 | [Magic bubble machine (midterm, group)](./pcomp/week-07-midterm/04-bubble-machine-midterm) |
-| 2026-11-10 | [Serial communication: Arduino and p5.js](./pcomp/week-10-proposals-i2c-spi/05-serial-arduino-p5) |
+| 2026-11-10 | [Serial communication, part 1: Arduino talking to p5.js (week 8)](./pcomp/week-08-serial-communication/05-serial-arduino-p5-part-1) |
+| 2026-11-10 | [Serial communication, part 2: map(), noise and the demo (week 7)](./pcomp/week-07-midterm/05-serial-arduino-p5-part-2) |
 | (date not recorded) | [NeuroTone proposal: accessible music-making](./pcomp/week-10-proposals-i2c-spi/06-neurotone-proposal) |
 | (date not recorded) | [NeuroTone final (Week 12): video installation](./pcomp/week-12-final-project/07-neurotone-final-week12) |
 
@@ -46,7 +47,3 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | Date | Project |
 |------|---------|
 | 2026-12-14 | [ASCII runner: endless platformer drawn in text](./icm/final/01-ascii-runner) |
-
-## Still to add
-
-The Sep 24 non-lab post ("emdr is one of the best things to ever happen to me") is not included; it isn't coursework. Send it if you want it added.

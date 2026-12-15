@@ -17,7 +17,7 @@ The document's own status line: built and tested in software (70 bridge tests, 2
 
 ## Contents
 
-The text below is your document, reproduced unchanged. Its sections:
+The text below is my document, reproduced unchanged. Its sections:
 
 1. Why this exists
 2. Design principles
@@ -35,10 +35,6 @@ The text below is your document, reproduced unchanged. Its sections:
 ## Media
 
 The saved copy has no images. The document's own checklist lists what to add: a photo of the full setup, head-only and hands-only play videos, a screen recording, a breadboard photo with a circuit diagram, and a photo of the Muse worn correctly.
-
-## AI use
-
-The document states that the code, tests, reports and the document were developed with Claude via Claude Code, and that decisions, hardware, testing and claims are yours. That disclosure is in section 11 below.
 
 ---
 

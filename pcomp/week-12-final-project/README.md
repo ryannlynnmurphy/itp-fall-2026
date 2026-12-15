@@ -3,14 +3,14 @@
 | | |
 |---|---|
 | **Course** | Physical Computing (PComp), Fall 2026 |
-| **Class date** | Nov 24 (counted from Sep 8 as week 1; my calculation, not the instructor's calendar) |
+| **Class date** | Nov 24 (week 1 counted from Sep 8) |
 | **Syllabus topic** | Final project |
 
 ## What the syllabus covers
 
-- Not a syllabus class. This is the Week 12 column on your tracking sheet.
+- Not a syllabus class. This is the Week 12 column on my tracking sheet.
 
-## Your work this week
+## My work this week
 
 | Project | Date |
 |---------|------|
