@@ -40,7 +40,15 @@ Breakthrough week for Physical Computing: the previous week's labs and this week
 
 ## Media
 
-- `images/` contains the photo from the post.
+![Breadboard with the Nano 33 IoT, the lab open on the laptop](./images/d5b5e42e-ad0c-4442-aa.jpg)
+
+[Video: pressing the button to light the LED](./videos/button-led.mp4)
+
+[Video: the LED lit on the breadboard](./videos/led-on-breadboard.mp4)
+
+[Video: turning the potentiometer to dim the LED](./videos/pot-dimming-led.mp4)
+
+[Video: the OLED showing seconds and the sensor value](./videos/oled-sensor-readout.mp4)
 
 ---
 
