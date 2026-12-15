@@ -7,7 +7,7 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 | Folder | Course |
 |--------|--------|
 | [`pcomp/`](./pcomp) | Physical Computing (Arduino, circuits, sensors) |
-| [`icm/`](./icm) | Introduction to Computational Media (p5.js): [`code/`](./icm/code) (weeks 1 to 7), then [`media/`](./icm/media) (weeks 8 to 14) |
+| [`icm/`](./icm) | Introduction to Computational Media (p5.js): [`code/`](./icm/code) (weeks 1 to 7), then [`media/`](./icm/media) (weeks 8 to 14), then [`final/`](./icm/final) |
 
 ## Projects
 
@@ -40,6 +40,12 @@ Project documentation for my first semester in NYU ITP, converted from my weekly
 |------|---------|
 | 2026-11-16 | [Spy hole: webcam revealed through a clipped circle](./icm/media/01-spy-hole-webcam-clip) |
 | 2026-12-06 | [Hand choir: handPose-controlled sine choir](./icm/media/02-handpose-choir) |
+
+### icm / final
+
+| Date | Project |
+|------|---------|
+| 2026-12-14 | [ASCII runner: endless platformer drawn in text](./icm/final/01-ascii-runner) |
 
 ## Still to add
 

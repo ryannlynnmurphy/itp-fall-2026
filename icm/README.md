@@ -15,3 +15,7 @@ Weekly p5.js assignments, Fall 2026. See [COURSE.md](./COURSE.md) for the syllab
 
 1. [Spy hole (webcam clip)](./media/01-spy-hole-webcam-clip)
 2. [Hand choir (handPose + sound)](./media/02-handpose-choir)
+
+## [final/](./final)
+
+1. [ASCII runner](./final/01-ascii-runner)
