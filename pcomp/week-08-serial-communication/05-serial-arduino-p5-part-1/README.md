@@ -29,7 +29,14 @@ Going through the earlier labs made the principles click: "I went from not knowi
 
 ## Media
 
-The saved copy of this post had no images or code, so there are none here.
+![Breadboard with two potentiometers, a button and the Nano 33 IoT](./images/breadboard-two-pots-button.webp)
+
+![Laptop with the lab open, the Arduino IDE and the breadboard](./images/setup-with-serial-monitor.webp)
+
+![Arduino IDE serial monitor stuck on "Connecting to Arduino NANO 33 IoT on COM3"](./images/serial-monitor-connecting-com3.webp)
+
+[Video: turning the potentiometers](./videos/turning-the-pots.mp4)
+
 
 ---
 

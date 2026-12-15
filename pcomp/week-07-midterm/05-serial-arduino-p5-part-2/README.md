@@ -21,7 +21,12 @@ The second half of the make-up post: fixing a `map()` problem, seeing the incomi
 
 ## Media
 
-The saved copy of this post had no images or video, so the demo is not here.
+![Serial monitor showing the string of comma-separated sensor values](./images/serial-monitor-numbers.webp)
+
+[Video: serial monitor with the numbers turning into letters and symbols](./videos/serial-monitor-noise.mp4)
+
+[Video: Arduino and p5.js talking to each other](./videos/arduino-talking-to-p5.mp4)
+
 
 ---
 
