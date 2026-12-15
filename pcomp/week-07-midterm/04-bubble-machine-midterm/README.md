@@ -38,7 +38,7 @@ Revisit for the finals and add **projections** for full thematic effect.
 
 ## Media
 
-The saved copy of this post contained text only. Photos and video from the original post are not in this repo yet.
+![Bubbles on the table after the machine ran](./images/bubbles-on-the-table.webp)
 
 ---
 
