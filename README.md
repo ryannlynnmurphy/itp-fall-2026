@@ -1,6 +1,6 @@
 # ITP Fall 2026
 
-Project documentation for my first semester in NYU ITP, from my weekly Substack ([ryannlynn.substack.com](https://ryannlynn.substack.com)) posts. Every project folder keeps the **original post text verbatim** and adds structured documentation: summary, materials, code, how it works, troubleshooting, and reflection.
+Project documentation for my first semester in NYU ITP, from my weekly Substack ([ryannlynn.substack.com](https://ryannlynn.substack.com)) posts.
 
 ## Courses
 
