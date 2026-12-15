@@ -50,7 +50,15 @@ Time management was the limiting factor: the lab was started late in the week. L
 
 ## Media
 
-- `images/` contains the photos from the post. A video of the second circuit was mentioned in the post but was not included in the saved export.
+Photos are in `images/` and embedded in the post text below.
+
+[Video: the power supply and voltage regulator](./videos/power-and-voltage-regulator.mp4)
+
+[Video: the LED circuit with the multimeter](./videos/led-circuit-with-multimeter.mp4)
+
+[Video: the button circuit](./videos/button-circuit.mp4)
+
+[Video: the button circuit working](./videos/button-circuit-working.mp4)
 
 ---
 
