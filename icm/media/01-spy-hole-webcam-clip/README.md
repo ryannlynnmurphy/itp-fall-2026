@@ -51,7 +51,9 @@ The webcam appears to be *behind* the black background, but in the code it is dr
 
 ## Media
 
-The post includes a still from a Bond title sequence article (Network9) as inspiration; it is a third-party image and was not copied into this repo.
+Inspiration: a still from the James Bond gun-barrel title sequence (from a Network9 article).
+
+![Gun-barrel still used as inspiration](./images/41487b1c-9eb9-4dda-af72-93251cf1591f_537x388.webp)
 
 ---
 
